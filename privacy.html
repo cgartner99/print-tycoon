@@ -92,9 +92,15 @@
     will be updated before that version is released, and the date above will change.</p>
 
   <h2>Contact</h2>
-  <p><a href="mailto:cgartner99@gmail.com">cgartner99@gmail.com</a></p>
+  <p><a class="button email" data-u="cgartner99" data-d="gmail.com" href="#">Email us</a></p>
 
   <footer>© 2026 Conner Gartner</footer>
 </main>
+  <script>
+    // The address is put together here so it never sits in the page as plain text.
+    document.querySelectorAll("a.email").forEach(function (a) {
+      a.href = "mailto:" + a.dataset.u + "@" + a.dataset.d + "?subject=3D%20Print%20Tycoon";
+    });
+  </script>
 </body>
 </html>

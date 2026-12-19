@@ -20,8 +20,9 @@
 
   <div class="card">
     <h2 style="margin-top:0">Contact</h2>
-    <p>Questions, bugs or ideas? Email <a href="mailto:cgartner99@gmail.com">cgartner99@gmail.com</a>.
-      Please include your iPhone model and what you were doing when the problem happened.</p>
+    <p>Questions, bugs or ideas? For a bug, include your iPhone model and what you were
+      doing when it happened.</p>
+    <p><a class="button email" data-u="cgartner99" data-d="gmail.com" href="#">Email support</a></p>
   </div>
 
   <h2>Common questions</h2>
@@ -58,5 +59,11 @@
 
   <footer>© 2026 Conner Gartner</footer>
 </main>
+  <script>
+    // The address is put together here so it never sits in the page as plain text.
+    document.querySelectorAll("a.email").forEach(function (a) {
+      a.href = "mailto:" + a.dataset.u + "@" + a.dataset.d + "?subject=3D%20Print%20Tycoon";
+    });
+  </script>
 </body>
 </html>
